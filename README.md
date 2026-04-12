@@ -26,7 +26,7 @@
 
 ## 🚀 About Me
 
-- 📍 **Based in:** Gurgaon, India
+- 📍 **Based in:** greater Noida, India
 - 💼 **Aspiring Data Scientist & Machine Learning Engineer** highly motivated to build real-world AI and data-driven projects.
 - 🎯 **Objective:** Actively seeking entry-level opportunities to apply my skills in Python, SQL, ML, and Data Analysis to solve impactful problems.
 - 🌱 **Currently Learning:** Building AI systems using RAG + LLMs, advancing SQL/Data Analysis, and solving ML problems daily.
@@ -41,17 +41,17 @@
 ### 🧬 [DermOscan – Skin Disease Detection](#)
 * Built a deep learning model for skin disease classification.
 * Utilized CNN-based architecture for precise image classification, achieving high accuracy on the test dataset.
-* **Tech:** Python, TensorFlow/Keras
+* **Tech:** Python, TensorFlow
 
-### 🤖 [AI Career Assistant (RAG + MCP)](#) *(In Progress)*
+### 🤖 [AI Career Assistant (RAG + MCP)](#) 
 * Developing an AI assistant utilizing Retrieval-Augmented Generation (RAG).
 * Integrated Vector Databases (FAISS/Chroma) for intelligent resume analysis and tailored job recommendations.
 * **Tech:** Python, LangChain, LLM APIs
 
-### 📊 [E-commerce Sales Dashboard](#) *(In Progress)*
+### 📊 [E-commerce Sales Dashboard](#) 
 * Building a business intelligence dashboard for actionable sales insights.
 * Performing end-to-end data cleaning, analysis, and visualization for metrics on revenue, customers, and products.
-* **Tech:** SQL, Python (Pandas), Power BI / Tableau
+* **Tech:** SQL, Python (Pandas), Power BI 
 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" alt="divider"/>
