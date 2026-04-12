@@ -26,7 +26,7 @@
 
 ## 🚀 About Me
 
-- 📍 **Based in:** Greater Noida, India
+- 📍 **Based in:** Gurgaon, India
 - 💼 **Aspiring Data Scientist & Machine Learning Engineer** highly motivated to build real-world AI and data-driven projects.
 - 🎯 **Objective:** Actively seeking entry-level opportunities to apply my skills in Python, SQL, ML, and Data Analysis to solve impactful problems.
 - 🌱 **Currently Learning:** Building AI systems using RAG + LLMs, advancing SQL/Data Analysis, and solving ML problems daily.
@@ -43,12 +43,12 @@
 * Utilized CNN-based architecture for precise image classification, achieving high accuracy on the test dataset.
 * **Tech:** Python, TensorFlow/Keras
 
-### 🤖 [AI Career Assistant (RAG + MCP)](#) 
+### 🤖 [AI Career Assistant (RAG + MCP)](#) *(In Progress)*
 * Developing an AI assistant utilizing Retrieval-Augmented Generation (RAG).
 * Integrated Vector Databases (FAISS/Chroma) for intelligent resume analysis and tailored job recommendations.
 * **Tech:** Python, LangChain, LLM APIs
 
-### 📊 [E-commerce Sales Dashboard](#) 
+### 📊 [E-commerce Sales Dashboard](#) *(In Progress)*
 * Building a business intelligence dashboard for actionable sales insights.
 * Performing end-to-end data cleaning, analysis, and visualization for metrics on revenue, customers, and products.
 * **Tech:** SQL, Python (Pandas), Power BI / Tableau
@@ -60,7 +60,10 @@
 ## 🛠️ Tech Arsenal
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,tensorflow,mysql,postgres,git,github,vscode" alt="Tech Stack" />
+  <img src="https://skillicons.dev/icons?i=python,tensorflow,mysql,postgres,git,github,vscode" alt="Data & Core Stack" />
+</p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=js,react,express,vite,vercel,figma" alt="Web & Design Stack" />
 </p>
 <p align="center">
   <img src="https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
@@ -68,6 +71,10 @@
   <img src="https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white" alt="Scikit-Learn"/>
   <img src="https://img.shields.io/badge/PowerBI-F2C811?style=for-the-badge&logo=Power%20BI&logoColor=white" alt="Power BI"/>
   <img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=Tableau&logoColor=white" alt="Tableau"/>
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Claude_AI-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude"/>
+  <img src="https://img.shields.io/badge/OpenAI_Codex-412991?style=for-the-badge&logo=openai&logoColor=white" alt="Codex"/>
 </p>
 
 <p align="center">
@@ -105,7 +112,8 @@ ayush_kumar = {
     "current_focus": [
         "Building AI systems using RAG + LLMs", 
         "Advanced SQL & Data Analysis",
-        "Solving ML problems daily"
+        "Solving ML problems daily",
+        "Deploying ML models with modern web stacks"
     ],
     "mindset": "Consistent, fast-learning, and ready to work hard",
     "mission": "Extracting meaningful insights from raw data"
